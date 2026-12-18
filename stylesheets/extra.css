@@ -49,6 +49,42 @@
     white-space: nowrap;
   }
 
+  .md-typeset details.enum-values {
+    margin: 0.8em 0 1.2em;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.2rem;
+    background: var(--md-code-bg-color);
+  }
+
+  .md-typeset details.enum-values > summary {
+    cursor: pointer;
+    padding-left: 0.8rem;
+  }
+
+  .md-typeset details.enum-values > summary::before {
+    content: none;
+    display: none;
+  }
+
+  .md-typeset .enum-values__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0 0.8rem 0.8rem;
+  }
+
+  .md-typeset .enum-values__item {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 0.2rem;
+    background: var(--md-default-bg-color);
+    color: var(--md-code-fg-color);
+    font-family: var(--md-code-font-family);
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
   /* Visually hidden SEO headings — present in HTML for crawlers, not shown to readers */
   .seo-headings {
     position: absolute;
