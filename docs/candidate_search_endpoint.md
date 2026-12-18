@@ -279,8 +279,125 @@ The `search_criteria` object supports 35+ parameters organized into logical cate
 | `current_title` | array of strings | Current job titles | `["Product Manager", "VP of Product"]` |
 | `previous_title` | array of strings | Previous job titles | `["Software Engineer", "Software Developer"]` |
 | `current_or_previous_title` | array of strings | Current or previous titles | `["VP of Sales", "Director of Sales"]` |
-| `department` | array of strings | Company departments | `["Product Management", "Engineering"]` |
+| `department` | array of strings | Company departments. Expand the list below for allowed values. | `["Product Management", "Software Development"]` |
 | `management_levels` | array of strings | Management levels | `["Director", "VP", "C-Level"]` |
+
+<details class="enum-values">
+<summary>Allowed <code>department</code> values</summary>
+<div class="enum-values__list">
+<span class="enum-values__item">C-Suite</span>
+<span class="enum-values__item">Executive</span>
+<span class="enum-values__item">Founder</span>
+<span class="enum-values__item">Product &amp; Engineering Executive</span>
+<span class="enum-values__item">Finance Executive</span>
+<span class="enum-values__item">HR Executive</span>
+<span class="enum-values__item">Legal Executive</span>
+<span class="enum-values__item">Marketing Executive</span>
+<span class="enum-values__item">Health Executive</span>
+<span class="enum-values__item">Operations Executive</span>
+<span class="enum-values__item">Sales Executive</span>
+<span class="enum-values__item">Product &amp; Engineering</span>
+<span class="enum-values__item">DevOps</span>
+<span class="enum-values__item">Graphic Design</span>
+<span class="enum-values__item">Product Design</span>
+<span class="enum-values__item">Web Design</span>
+<span class="enum-values__item">Information Technology</span>
+<span class="enum-values__item">Project Engineering</span>
+<span class="enum-values__item">Quality Assurance</span>
+<span class="enum-values__item">Mechanical Engineering</span>
+<span class="enum-values__item">Electrical Engineering</span>
+<span class="enum-values__item">Data Science</span>
+<span class="enum-values__item">Software Development</span>
+<span class="enum-values__item">Web Development</span>
+<span class="enum-values__item">Information Security</span>
+<span class="enum-values__item">Network Operations</span>
+<span class="enum-values__item">Systems Administration</span>
+<span class="enum-values__item">Product Management</span>
+<span class="enum-values__item">Artificial Intelligence / Machine Learning</span>
+<span class="enum-values__item">Digital Transformation</span>
+<span class="enum-values__item">Finance</span>
+<span class="enum-values__item">Accounting</span>
+<span class="enum-values__item">Tax</span>
+<span class="enum-values__item">Investment Management</span>
+<span class="enum-values__item">Financial Planning &amp; Analysis</span>
+<span class="enum-values__item">Risk</span>
+<span class="enum-values__item">Financial Reporting</span>
+<span class="enum-values__item">Investor Relations</span>
+<span class="enum-values__item">Financial Strategy</span>
+<span class="enum-values__item">Internal Audit &amp; Control</span>
+<span class="enum-values__item">HR</span>
+<span class="enum-values__item">Recruiting</span>
+<span class="enum-values__item">Compensation &amp; Benefits</span>
+<span class="enum-values__item">Learning &amp; Development</span>
+<span class="enum-values__item">Diversity &amp; Inclusion</span>
+<span class="enum-values__item">Employee &amp; Labor Relations</span>
+<span class="enum-values__item">Talent Management</span>
+<span class="enum-values__item">Legal</span>
+<span class="enum-values__item">Legal Counsel</span>
+<span class="enum-values__item">Compliance</span>
+<span class="enum-values__item">Contracts</span>
+<span class="enum-values__item">Corporate Secretary</span>
+<span class="enum-values__item">Litigation</span>
+<span class="enum-values__item">Privacy</span>
+<span class="enum-values__item">Paralegal</span>
+<span class="enum-values__item">Judicial</span>
+<span class="enum-values__item">Marketing</span>
+<span class="enum-values__item">Content Marketing</span>
+<span class="enum-values__item">Product Marketing</span>
+<span class="enum-values__item">Brand Management</span>
+<span class="enum-values__item">Public Relations (PR)</span>
+<span class="enum-values__item">Event Marketing</span>
+<span class="enum-values__item">Advertising</span>
+<span class="enum-values__item">Customer Experience</span>
+<span class="enum-values__item">Demand Generation</span>
+<span class="enum-values__item">Digital Marketing</span>
+<span class="enum-values__item">Search Engine Optimization (SEO)</span>
+<span class="enum-values__item">Social Media Marketing</span>
+<span class="enum-values__item">Broadcasting</span>
+<span class="enum-values__item">Editorial</span>
+<span class="enum-values__item">Journalism</span>
+<span class="enum-values__item">Video</span>
+<span class="enum-values__item">Writing</span>
+<span class="enum-values__item">Health</span>
+<span class="enum-values__item">Dental</span>
+<span class="enum-values__item">Doctor</span>
+<span class="enum-values__item">Fitness</span>
+<span class="enum-values__item">Nursing</span>
+<span class="enum-values__item">Therapy</span>
+<span class="enum-values__item">Wellness</span>
+<span class="enum-values__item">Medical Administration</span>
+<span class="enum-values__item">Medical Education &amp; Training</span>
+<span class="enum-values__item">Medical Research</span>
+<span class="enum-values__item">Clinical Operations</span>
+<span class="enum-values__item">Operations</span>
+<span class="enum-values__item">Logistics</span>
+<span class="enum-values__item">Project Management</span>
+<span class="enum-values__item">Office Operations</span>
+<span class="enum-values__item">Customer Service / Support</span>
+<span class="enum-values__item">Product</span>
+<span class="enum-values__item">Call Center</span>
+<span class="enum-values__item">Corporate Strategy</span>
+<span class="enum-values__item">Facilities Management</span>
+<span class="enum-values__item">Quality Management</span>
+<span class="enum-values__item">Supply Chain</span>
+<span class="enum-values__item">Manufacturing</span>
+<span class="enum-values__item">Real Estate</span>
+<span class="enum-values__item">Sales</span>
+<span class="enum-values__item">Business Development</span>
+<span class="enum-values__item">Customer Success</span>
+<span class="enum-values__item">Account Management</span>
+<span class="enum-values__item">Channel Sales</span>
+<span class="enum-values__item">Inside Sales</span>
+<span class="enum-values__item">Sales Enablement</span>
+<span class="enum-values__item">Sales Operations</span>
+<span class="enum-values__item">Pipeline</span>
+<span class="enum-values__item">Education</span>
+<span class="enum-values__item">Administration</span>
+<span class="enum-values__item">Professor</span>
+<span class="enum-values__item">Teacher</span>
+<span class="enum-values__item">Researcher</span>
+</div>
+</details>
 
 When `include_similar_titles` is `true`, each of `current_title`, `previous_title`, and `current_or_previous_title` is expanded on its own. The response field for each parameter is listed under [Extended Title Search](#extended-title-search-include_similar_titles).
 
@@ -324,10 +441,38 @@ When `include_similar_titles` is `true`, each of `current_title`, `previous_titl
 
 | Parameter | Type | Description | Example |
 |-----------|------|-------------|---------|
-| `company_industry` | array of strings | Company industries | `["Software Engineering"]` |
+| `company_industry` | array of strings | Company industries. Expand the list below for allowed values. | `["IT & Software"]` |
 | `company_industry_keywords` | array of strings | Industry keywords | `["SaaS", "B2B"]` |
 | `company_naics_code` | array of strings | NAICS codes | `["541330", "541512"]` |
 | `company_sic_code` | array of strings | SIC codes | `["7372"]` |
+
+<details class="enum-values">
+<summary>Allowed <code>company_industry</code> values</summary>
+<div class="enum-values__list">
+<span class="enum-values__item">Agriculture &amp; Fishing</span>
+<span class="enum-values__item">Business Services</span>
+<span class="enum-values__item">Construction</span>
+<span class="enum-values__item">Consumer Services</span>
+<span class="enum-values__item">Education</span>
+<span class="enum-values__item">Energy, Utilities &amp; Waste Treatment</span>
+<span class="enum-values__item">Finance</span>
+<span class="enum-values__item">Government &amp; Public Services</span>
+<span class="enum-values__item">Healthcare</span>
+<span class="enum-values__item">Leisure &amp; Hospitality</span>
+<span class="enum-values__item">Law Firms &amp; Legal Services</span>
+<span class="enum-values__item">Manufacturing</span>
+<span class="enum-values__item">Media &amp; Internet</span>
+<span class="enum-values__item">Metals &amp; Mining</span>
+<span class="enum-values__item">Organizations</span>
+<span class="enum-values__item">Real Estate</span>
+<span class="enum-values__item">Research &amp; Technology</span>
+<span class="enum-values__item">Retail</span>
+<span class="enum-values__item">IT &amp; Software</span>
+<span class="enum-values__item">Telecommunications</span>
+<span class="enum-values__item">Supply Chain &amp; Logistics</span>
+<span class="enum-values__item">Transportation</span>
+</div>
+</details>
 
 ### Company Intelligence
 
@@ -846,7 +991,7 @@ if response['credits']['remaining'] < 100:
 {
   "search_criteria": {
     "current_title": ["VP of Sales", "Director of Sales", "Sales Manager"],
-    "company_industry": ["Software", "SaaS"],
+    "company_industry": ["IT & Software"],
     "company_size": ["51-200", "201-500"],
     "management_levels": ["Director", "VP"]
   },
