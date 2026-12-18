@@ -275,7 +275,6 @@ Success Case
 | `success` | boolean | Whether lookup succeeded (true) |
 | `profile` | object | Enriched profile data (see below) |
 | `contact_data_retrieved` | array of strings | Types of data retrieved |
-| `retrieved_at` | string | ISO timestamp when data was retrieved |
 
 Failure Case
 
@@ -946,5 +945,5 @@ with ThreadPoolExecutor(max_workers=15) as executor:
 
 ---
 
-*Last Updated: November 4, 2026*
+*Last Updated: December 18, 2026*
 

@@ -381,13 +381,12 @@ Add quotes around search terms to specify exact matches:
 ```json
 {
   "search_criteria": {
-    "name": ["\"Marc Benioff\""],
+    "current_title": ["\"Software Engineer\""],
     "current_employer": ["\"IBM\""]
   }
 }
 ```
 
-Without quotes, `"Marc Benioff"` matches "Marc Benioff", "Benioff Marc", "Marc Anthony Benioff", and ignores typos.
 With quotes, only exact matches are returned.
 
 ### Exclude Terms
@@ -1043,5 +1042,5 @@ Use the full parsed criteria from `jd_searched` (not only titles) so every page 
 
 ---
 
-*Last Updated: September 24, 2026*
+*Last Updated: Dec 18, 2026*
 
